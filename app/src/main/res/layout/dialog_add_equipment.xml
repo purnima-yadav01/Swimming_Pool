@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog_rounded"
+    android:padding="16dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <TextView
+            android:id="@+id/tvGreeting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Equipment"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_gravity="center"/>
+
+        <EditText
+            android:id="@+id/etEquipmentName"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="25dp"
+            android:hint="Equipment Name"
+            android:inputType="textCapWords"
+            android:background="@drawable/bg_edittext"
+            android:padding="10dp"
+            android:text=""
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textColorHint="@color/gray"/>
+
+        <EditText
+            android:id="@+id/etInstallDate"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="15dp"
+            android:hint="Install Date (dd/MM/yyyy)"
+            android:focusable="false"
+            android:clickable="true"
+            android:background="@drawable/bg_edittext"
+            android:padding="12dp"
+            android:textColor="@color/black"
+            android:text=""
+            android:textSize="14sp"
+            android:textColorHint="@color/gray"/>
+
+        <EditText
+            android:id="@+id/etLastMaintenance"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="15dp"
+            android:hint="Last Maintenance (dd/MM/yyyy)"
+            android:focusable="false"
+            android:clickable="true"
+            android:background="@drawable/bg_edittext"
+            android:padding="12dp"
+            android:text=""
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textColorHint="@color/gray"/>
+
+        <EditText
+            android:id="@+id/etWarranty"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="15dp"
+            android:hint="Warranty Period (e.g., 2 years)"
+            android:inputType="text"
+            android:background="@drawable/bg_edittext"
+            android:padding="12dp"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:text=""
+            android:textColorHint="@color/gray"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:paddingTop="20dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cancel"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                app:cornerRadius="10dp"
+                android:textAllCaps="false"
+                android:textSize="14sp"
+                android:textColor="@color/black"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAdd"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add"
+                android:layout_marginStart="12dp"
+                android:textAllCaps="false"
+                android:textSize="14sp"
+                android:backgroundTint="@color/guest_button_colors"
+                android:textColor="@android:color/white"
+                app:cornerRadius="10dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

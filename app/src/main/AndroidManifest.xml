@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission
+        android:name="android.permission.CAMERA"
+        tools:ignore="PermissionImpliesUnsupportedChromeOsHardware" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:name=".application.SwimmingPool"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SwimmingPool"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".customers.ui.shop.ApplyCouponActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.shop.RecommendedForYouActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.shop.CheckoutAddressActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.tasks.TaskActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.RecordsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.setting.AlertNotificationSettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.setting.NotificationDetailsPageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.home.ActiveViewIssueDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.home.ActiveIssueListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.TechnicianSignUpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.setting.HelpCenterWebViewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.setting.TechNotificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.setting.TechChangePassActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.setting.UpdateTechnicianProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.setting.TechnicianProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.profile.CustomerServiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.shop.AddAddressActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.home.ViewTestHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.home.StartServiceListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.record.RecordDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.home.ViewDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.clients.ClientProfileDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.home.CompleteServiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.home.ActiveServiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.home.StartServiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.ui.home.AddTestReadingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.myorders.FeedBackActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.myorders.TrackOrderDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.shop.ViewAllOfferListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.shop.PaymentSuccessActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.shop.ViewAllProductActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.myorders.OrderDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.home.ScheduleActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.home.CalculateChemicalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.home.WeatherActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.setting.AskQuestionsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.setting.DirectSupportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.setting.CommunityActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.profile.ProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
+            android:name=".customers.ui.shop.ReviewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".technicians.HomeActivity"
+            android:exported="false"
+            android:label="@string/title_activity_home" />
+        <activity
+            android:name=".customers.ui.home.PoolStatusActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.shop.CheckoutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.setting.SettingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.servicehistory.ServiceHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.invoice.InvoiceDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.invoice.MyInvoiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.shop.AddressActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity
+            android:name=".customers.ui.shop.AddToCartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.shop.ProductDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ChangePasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VerifyotpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.paymethod.PayMethodActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.wishlist.WishlistActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.myorders.MyOrdersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.ui.equipment.EquipmentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".NotificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ForgetActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customers.DashboardActivity"
+            android:exported="false"
+            android:label="@string/title_activity_dashboard" />
+        <activity
+            android:name=".SignupActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

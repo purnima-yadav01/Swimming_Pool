@@ -1,0 +1,31 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Gray background -->
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <corners android:radius="6dp"/>
+            <solid android:color="#DADADA"/>
+        </shape>
+    </item>
+
+    <!-- Yellow zone -->
+    <item android:id="@android:id/secondaryProgress">
+        <clip>
+            <shape android:shape="rectangle">
+                <corners android:radius="6dp"/>
+                <solid android:color="#FBC02D"/>
+            </shape>
+        </clip>
+    </item>
+
+    <!-- Green zone -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape android:shape="rectangle">
+                <corners android:radius="6dp"/>
+                <solid android:color="#43A047"/>
+            </shape>
+        </clip>
+    </item>
+
+</layer-list>

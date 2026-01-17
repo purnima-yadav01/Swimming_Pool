@@ -1,0 +1,73 @@
+<resources>
+
+    <string name="app_name">Swimming Pool</string>
+    <string name="user">User Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="mobile_number">Mobile Number</string>
+    <string name="password">Password</string>
+    <string name="userHint">User Name</string>
+    <string name="email_address_hint">Email Address</string>
+    <string name="mobile_number_hint">Mobile Number</string>
+    <string name="password_hint">Password</string>
+    <string name="login_to_account">Access your account to continue</string>
+    <string name="new_user_account">New User Account</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="don_t_have_an_account">Don’t have an account?</string>
+    <string name="log_in">Log In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="login">LOGIN</string>
+    <string name="signup">SIGNUP</string>
+    <string name="already_have_an_account">Already have an account?</string>
+    <string name="log_in_with_google">Log in with Google</string>
+    <string name="login_with_swimming_pool">Login with Swimming Pool</string>
+    <string name="email_or_phone_number">Email or Phone Number</string>
+    <string name="or">OR</string>
+    <string name="title_activity_dashboard">DashboardActivity</string>
+    <string name="title_home">Home</string>
+    <string name="title_tasks">Tasks</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="title_client">Clients</string>
+    <string name="title_shop">Shop</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_activity_home">HomeActivity</string>
+    <string name="title_record">Records</string>
+    <string name="title_setting">Settings</string>
+    <string name="ok">OK</string>
+    <string name="unable_to_connect">Unable to connect to the internet please try again</string>
+    <string name="server_error">Server Error</string>
+    <string name="please_wait">please wait</string>
+    <string name="address">Address</string>
+    <string name="please_enter_user_name">please enter user name</string>
+    <string name="please_enter_email_id">please enter email id</string>
+    <string name="please_enter_mobile_number">please enter mobile number</string>
+    <string name="please_enter_your_dob">please enter your Address</string>
+    <string name="please_enter_old_password">please enter Old Password</string>
+    <string name="please_enter_new_password">please enter New Password</string>
+    <string name="please_enter_confirm_password">please enter Confirm Password</string>
+    <string name="password_not_match">password not match</string>
+    <string name="something_went_wrong">Something went wrong</string>
+
+    <style name="MyOutlinedInputStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">10dp</item>
+        <item name="boxCornerRadiusTopEnd">10dp</item>
+        <item name="boxCornerRadiusBottomStart">10dp</item>
+        <item name="boxCornerRadiusBottomEnd">10dp</item>
+        <item name="boxCollapsedPaddingTop">0dp</item>
+
+    </style>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="change_picture">Change Picture</string>
+    <string name="upload_photo">Upload Photo</string>
+    <string name="submit">Submit</string>
+    <string name="share_tips">Share Tips</string>
+    <string name="connect_with_other_pool_owners">Connect With Other Pool Owners</string>
+    <string name="ask_questions">Ask Questions</string>
+    <string name="community">Community</string>
+    <string name="live_chat_support">Live Chat Support</string>
+    <string name="email_support">Email Support</string>
+    <string name="phone_support">Phone Support</string>
+    <string name="help_articles">Help Articles</string>
+    <string name="faq_section">FAQ Section</string>
+
+</resources>
